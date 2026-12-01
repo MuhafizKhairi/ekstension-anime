@@ -12,5 +12,5 @@ Koleksi extension Aniyomi/Anikku buatan sendiri. Tiap extension tinggal ditaruh 
 
 ## Catatan
 
-- Ikon `res/mipmap-*/ic_launcher.png` belum ikut di repo ini (ikon sementara huruf D, bisa diganti logo situsnya).
+- Ikon `res/mipmap-*/ic_launcher.png` sudah ada di repo (ikon sementara huruf D, bisa diganti logo situsnya).
 - Situs Doronime itu situs download, bukan streaming — halaman episode cuma ada file MKV di Google Drive/Acefile/Gofile. Extension ini cuma me-resolve link Google Drive-nya.
