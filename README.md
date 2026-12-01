@@ -8,7 +8,7 @@ Koleksi extension Aniyomi/Anikku buatan sendiri. Tiap extension tinggal ditaruh 
 
 ## Extension yang ada
 
-- **Doronime** (`doronime/`) — extension buat situs fansub Indonesia Doronime (https://doroni.me). Detail lengkap, batasan, dan cara build ada di [doronime/README.md](doronime/README.md). APK hasil build: `Doronime-v1.apk` (193 KB, lib 14).
+- **Doronime** (`doronime/`) — extension buat situs fansub Indonesia Doronime (https://doroni.me). Detail lengkap, batasan, dan cara build ada di [doronime/README.md](doronime/README.md). APK hasil build: `Doronime-v2.apk` (3,9 MB, lib 14).
 
 ## Catatan
 
